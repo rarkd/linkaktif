@@ -1,0 +1,9 @@
+{
+    "name":  "com.hackathon.link_saver",
+    "description":  "Native Messaging Host untuk ekstensi Simpan Link TXT",
+    "path":  "C:\\Users\\USER\\Documents\\hc\\HACKATHON_LINK\\ex\\native-host\\host.bat",
+    "type":  "stdio",
+    "allowed_origins":  [
+                            "chrome-extension://njmepdefmpliafoaonjpgmgbblnhiaaa/"
+                        ]
+}

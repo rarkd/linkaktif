@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simpan Link TXT</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div>
+        <h1>Simpan Link TXT</h1>
+        <p class="subtitle" id="dbPath" title="Lokasi database TXT">
+          C:\Users\USER\Documents\hc\HACKATHON_LINK\ex\links.txt
+        </p>
+      </div>
+      <span id="statusBadge" class="badge badge-loading">Mengecek...</span>
+    </header>
+
+    <div id="setupAlert" class="alert hidden">
+      <strong>Native Host belum terhubung.</strong>
+      <p>
+        Klik dua kali file <code>native-host\install_host.bat</code> lalu muat ulang ekstensi ini agar browser dapat menulis langsung ke <code>links.txt</code>.
+      </p>
+      <p id="errorDetail" class="error-detail"></p>
+    </div>
+
+    <section class="card">
+      <div class="field">
+        <label for="urlInput">URL Link</label>
+        <input type="url" id="urlInput" placeholder="https://..." />
+      </div>
+      <button id="saveBtn" class="btn-primary">Simpan ke links.txt</button>
+      <div id="feedbackMsg" class="feedback hidden"></div>
+    </section>
+
+    <section class="list-section">
+      <div class="list-header">
+        <h2>Daftar Link (<span id="linkCount">0</span>)</h2>
+        <input type="search" id="searchInput" placeholder="Cari link..." />
+      </div>
+      <ul id="linkList" class="link-list"></ul>
+    </section>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

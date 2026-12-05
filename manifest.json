@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Simpan Link TXT",
+  "version": "1.0.0",
+  "description": "Catat dan simpan link lewat klik kanan langsung ke database links.txt lokal.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmcQULzPN34OpE45V5ji54+63hOjO2so4isEFKnnUqY6b7AQ05sJDFR0z+khUqq/SvD+Vlb83Eyebp+RHi57fc+UiCjwz3YVHnA2h2PAZmNVE/Z+N0P0bN0nitQ2m14sNnLQ2hKayXOZ2fI6JRwfkUjF5go/Uil/oXPQiQ9NEOmjm16kT/foHtDoOn1SUjmN/YXdS1uh9vgNGvElBGQyQ+9/s5Pzex/oU+ZN78rHnw/RjiI+2bqWlMlzl+bOWBSbjEmE90e6GzvbsL8kxN4y++u7j4YjiapGhKQandk9KY0DQo8clIic4duFl4Fe2GluRS0ASaplntydqxRj5r4lpAwIDAQAB",
+  "permissions": [
+    "contextMenus",
+    "nativeMessaging",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Simpan Link TXT",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
